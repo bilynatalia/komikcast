@@ -1,29 +1,31 @@
 <div align="center">
 
-  <!-- Animated Header Wave -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:ec4899&height=160&section=header&text=KOMIKCAST&fontSize=54&fontAlignY=35&animation=twinkling&fontColor=ffffff" alt="Komikcast Header" />
+  <!-- Animated Header -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:ec4899&height=170&section=header&text=KOMIKCAST&fontSize=56&fontAlignY=35&animation=twinkling&fontColor=ffffff" alt="Komikcast Header" />
 
   <br/>
 
-  <img src="https://cloudassetskita.com/uploads/kclogo-d386495e.png" alt="Komikcast Logo" width="220" />
+  <img src="https://cloudassetskita.com/uploads/kclogo-d386495e.png" alt="Komikcast Logo" width="240" />
 
   <br/>
   <br/>
 
   <!-- Animated Typing -->
-  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=20&duration=2200&pause=800&center=true&vCenter=true&width=700&lines=Baca+komik+lebih+nikmat.;Cepat.+Bersih.+Premium.;Scroll+%E2%86%92+Temukan+%E2%86%92+Baca." alt="Typing SVG" />
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=20&duration=2400&pause=800&center=true&vCenter=true&width=760&lines=Baca+komik+lebih+nikmat.;Cepat.+Bersih.+Premium.;Scroll+halus,+tampilan+adem,+fokus+ke+cerita."
+    alt="Typing SVG"
+  />
 
   <br/>
   <br/>
 
-  <!-- Simple Badges (No Tech Stack) -->
   <a href="https://s1.komikcast00.co.id/">
-    <img src="https://img.shields.io/badge/WEBSITE-ONLINE-22c55e?style=for-the-badge&labelColor=0b1220" alt="Website Online" />
+    <img src="https://img.shields.io/badge/OPEN-WEBSITE-22c55e?style=for-the-badge&labelColor=0b1220" alt="Open Website"/>
   </a>
   <a href="https://s1.komikcast00.co.id/">
-    <img src="https://img.shields.io/badge/LIVE-DEMO-60a5fa?style=for-the-badge&labelColor=0b1220" alt="Live Demo" />
+    <img src="https://img.shields.io/badge/LIVE-DEMO-60a5fa?style=for-the-badge&labelColor=0b1220" alt="Live Demo"/>
   </a>
-  <img src="https://img.shields.io/badge/READING-EXPERIENCE-f472b6?style=for-the-badge&labelColor=0b1220" alt="Reading Experience" />
+  <img src="https://img.shields.io/badge/READING-EXPERIENCE-f472b6?style=for-the-badge&labelColor=0b1220" alt="Reading Experience"/>
 
   <br/>
   <br/>
@@ -33,8 +35,7 @@
   <br/>
   <br/>
 
-  <!-- Animated Divider -->
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7c3aed,100:ec4899&height=2&section=header" width="80%" alt="divider" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7c3aed,100:ec4899&height=2&section=header" width="85%" alt="divider" />
 
 </div>
 
@@ -43,62 +44,52 @@
 ## ✨ Tentang Komikcast
 
 Komikcast adalah tempat baca komik yang fokus ke satu hal: **kenyamanan**.  
-Tanpa ribet, tanpa gangguan — tinggal buka, jelajah, dan baca.
+Tampilan adem, navigasi halus, dan pengalaman baca yang bikin betah.
 
-> **Everything Good** = tampilan enak, navigasi halus, pengalaman baca yang bikin betah.
+**Tanpa ribet. Tanpa ganggu. Tinggal buka → pilih → baca.**
 
 <br/>
 
 ## 💎 Kenikmatan yang Kamu Rasakan
 
-- **Tampilan premium & nyaman di mata** — rapi, modern, terasa “mahal”
+- **Tampilan premium** — rapi, modern, enak di mata
 - **Cepat & responsif** — pindah halaman terasa ringan
-- **Bersih & fokus** — pengalaman baca tanpa distraksi
-- **Jelajah koleksi tanpa capek** — tinggal scroll untuk lanjut
-- **Rapi di semua perangkat** — HP, tablet, sampai layar besar
+- **Fokus ke konten** — pengalaman baca yang bersih
+- **Jelajah koleksi tanpa capek** — scroll terus untuk cari judul
+- **Nyaman di semua perangkat** — dari HP sampai layar besar
 
 <br/>
 
 ## 🖼️ Preview
 
-> Taruh screenshot / GIF kamu di folder `public/` atau `assets/`, lalu update link di bawah.
-
 <div align="center">
-  <img src="https://placehold.co/1000x520/0b1220/ffffff?text=Komikcast+Preview+1" width="90%" alt="Preview 1" />
-  <br/><br/>
-  <img src="https://placehold.co/1000x520/0b1220/ffffff?text=Komikcast+Preview+2" width="90%" alt="Preview 2" />
+  <img src="./assets/preview-1.png" width="32%" alt="Preview 1" />
+  <img src="./assets/preview-2.png" width="32%" alt="Preview 2" />
+  <img src="./assets/preview-3.png" width="32%" alt="Preview 3" />
 </div>
 
 <br/>
 
-## 🚀 Cara Menikmati Komikcast
+## 🚀 Cara Pakai
 
 1. Buka website
 2. Jelajah koleksi
-3. Pilih judul
+3. Pilih judul favorit
 4. Baca dengan nyaman 😄
 
 <br/>
 
-## 🧭 Navigasi Cepat
+## ⭐ Highlight
 
-- **Home**: Jelajah judul populer & update
-- **Unlimited**: Scroll koleksi tanpa tombol next/prev
-- **Detail**: Ringkas, jelas, fokus ke isi
-
-<br/>
-
-## 🤝 Kontribusi
-
-Kalau kamu punya ide untuk bikin pengalaman baca makin nikmat:
-- Kirim masukan / saran
-- Bikin PR kecil untuk perbaikan UI/UX
-- Bantu rapihin tampilan & kenyamanan
+- **Trending** yang jelas dan menggoda untuk dibuka
+- **Update terbaru** yang rapi dan informatif
+- **Menu cepat** biar navigasi makin sat-set
+- **Desain gelap yang elegan** buat baca lama tetap nyaman
 
 <br/>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:ec4899&height=120&section=footer&animation=twinkling" alt="Footer wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:ec4899&height=130&section=footer&animation=twinkling" alt="Footer wave" />
   <p>Crafted with 🖤 by <a href="https://github.com/bilynatalia">Penjaga Bumi</a></p>
   <p><b><a href="https://s1.komikcast00.co.id/">Kunjungi Situs</a></b></p>
 </div>
