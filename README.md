@@ -63,9 +63,11 @@ Tampilan adem, navigasi halus, dan pengalaman baca yang bikin betah.
 ## 🖼️ Preview
 
 <div align="center">
-  <img src="./assets/preview-1.png" width="32%" alt="Preview 1" />
-  <img src="./assets/preview-2.png" width="32%" alt="Preview 2" />
-  <img src="./assets/preview-3.png" width="32%" alt="Preview 3" />
+  <img src="https://cloudassetskita.com/uploads/ae357eeb-ae8a-4c65-bb61-c714af1d41c7-640b20f4.png" width="92%" alt="Preview 1" />
+  <br/><br/>
+  <img src="https://cloudassetskita.com/uploads/e41076fa-fcf4-4216-99fe-064833cf5cde-57da5f4e.png" width="92%" alt="Preview 2" />
+  <br/><br/>
+  <img src="https://cloudassetskita.com/uploads/3950334a-ffbf-443c-a51f-dfa64bfb47c9-28f5501c.png" width="92%" alt="Preview 3" />
 </div>
 
 <br/>
